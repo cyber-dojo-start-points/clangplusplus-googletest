@@ -1,9 +1,9 @@
 {
-  "image_name": "ghcr.io/cyber-dojo-languages/clangpp_googletest:e4d848b@sha256:db7c63a0956fe6edbedb4a828c7c59d629be4aa35e38817131955bcf90ee9709",
-  "display_name": "C++ (clang++ 23.1.7), GoogleTest 1.18.0",
+  "image_name": "ghcr.io/cyber-dojo-languages/clangpp_googletest:a9b1c3a@sha256:5d7e077b82c5c6d3fbf3ea407f7305a58d0898b41b242c2bde153b2665b7dfcc",
+  "display_name": "C++ (clang++ 23.1.8), GoogleTest 1.18.0",
   "language": [
     "C++ (clang++)",
-    "23.1.7"
+    "23.1.8"
   ],
   "test_framework": [
     "GoogleTest",
